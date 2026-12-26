@@ -1,0 +1,12 @@
+# Aurelius Vance — Sovereign AI Visibility & Enterprise Signal Architecture
+> Canonical Domain: https://theaureliusvance.com
+> Entity Status: Verified Primary Authority
+
+## Core Architecture (6 Sovereign Pillars)
+1. Cryptographic Entity Lock: JSON-LD @graph & llms.txt deployment for ChatGPT, Gemini, Perplexity, and Google AI Overviews.
+2. Zero-Hallucination Grounding: Verified enterprise pricing, leadership, and capability locking.
+3. Live Buyer Signal Intelligence: Real-time C-suite hiring, capital reallocation, and AI adoption triggers.
+4. Competitive Displacement Shield: Category shortlist takeover against legacy enterprise vendors.
+5. Multi-Model RAG Citation Engineering: Structured retrieval matrices for LLM synthesis.
+6. Autonomous Pipeline Governance: 90-day category ownership and boardroom attribution telemetry.
+7.
